@@ -89,7 +89,7 @@ AIML-cinematch/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/AIML-cinematch.git
+git clone https://github.com/kuldeep811p/AIML-cinematch.git
 cd AIML-cinematch
 ```
 
@@ -198,10 +198,10 @@ All scripts exit silently on success and print progress + results along the way.
 
 ##  Screenshots
 
-<img width="779" height="209" alt="image" src="https://github.com/user-attachments/assets/08f962b6-dd00-4021-9577-350d4e6129ff" />
-<img width="894" height="413" alt="image" src="https://github.com/user-attachments/assets/a687215d-935c-484b-a3dc-b615afd996fa" />
-<img width="929" height="391" alt="image" src="https://github.com/user-attachments/assets/b670b163-1f3a-4b5e-a121-b347f76d1960" />
-<img width="669" height="179" alt="image" src="https://github.com/user-attachments/assets/ac867a41-0472-46d3-a920-299dc57d096d" />
+<img width="779" height="209" alt="CineMatch recommendation output" src="https://github.com/user-attachments/assets/08f962b6-dd00-4021-9577-350d4e6129ff" />
+<img width="894" height="413" alt="CineMatch model evaluation output" src="https://github.com/user-attachments/assets/a687215d-935c-484b-a3dc-b615afd996fa" />
+<img width="929" height="391" alt="CineMatch recommendation results" src="https://github.com/user-attachments/assets/b670b163-1f3a-4b5e-a121-b347f76d1960" />
+<img width="669" height="179" alt="CineMatch additional command-line output" src="https://github.com/user-attachments/assets/ac867a41-0472-46d3-a920-299dc57d096d" />
 
 
 ---
